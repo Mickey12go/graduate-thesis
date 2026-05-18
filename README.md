@@ -54,6 +54,3 @@ python cloud_extreme.py
 * **开发语言**：Python
 * **核心技术**：乘积量化 (PQ)、标量积加密 (ASPE)、OPQ 空间重构、JIT 编译加速、密态查表盲算
 
-```
-
-```
